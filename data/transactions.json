@@ -1,0 +1,2147 @@
+[
+    {
+    "id": "TRX-0001",
+    "datetime": "2026-11-06 09:45:33",
+    "customer_name": "Olivia Rahayu",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-017",
+        "name": "Hanasui Eyebrow Pencil",
+        "brand": "Hanasui",
+        "category": "Makeup",
+        "price": 19000,
+        "qty": 1,
+        "subtotal": 19000
+        },
+        {
+        "product_id": "PRD-029",
+        "name": "Mustika Ratu Lulur Mandi",
+        "brand": "Mustika Ratu",
+        "category": "Body Care",
+        "price": 27000,
+        "qty": 3,
+        "subtotal": 81000
+        },
+        {
+        "product_id": "PRD-012",
+        "name": "Make Over Powerstay Matte Powder Foundation",
+        "brand": "Make Over",
+        "category": "Makeup",
+        "price": 145000,
+        "qty": 2,
+        "subtotal": 290000
+        },
+        {
+        "product_id": "PRD-028",
+        "name": "Citra Hand & Body Lotion",
+        "brand": "Citra",
+        "category": "Body Care",
+        "price": 21000,
+        "qty": 2,
+        "subtotal": 42000
+        },
+        {
+        "product_id": "PRD-031",
+        "name": "Makarizo Hair Energy Treatment",
+        "brand": "Makarizo",
+        "category": "Hair Care",
+        "price": 55000,
+        "qty": 2,
+        "subtotal": 110000
+        }
+    ],
+    "subtotal": 542000,
+    "discount_percent": 10,
+    "discount_amount": 54200,
+    "total": 487800,
+    "paid": 487800,
+    "change": 0,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0002",
+    "datetime": "2026-11-06 10:28:00",
+    "customer_name": "Eka Putri",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+        {
+        "product_id": "PRD-001",
+        "name": "Wardah Lightening Day Cream",
+        "brand": "Wardah",
+        "category": "Skincare",
+        "price": 38000,
+        "qty": 3,
+        "subtotal": 114000
+        },
+        {
+        "product_id": "PRD-006",
+        "name": "Somethinc Holyshield Sunscreen Gel SPF50+",
+        "brand": "Somethinc",
+        "category": "Skincare",
+        "price": 95000,
+        "qty": 1,
+        "subtotal": 95000
+        },
+        {
+        "product_id": "PRD-029",
+        "name": "Mustika Ratu Lulur Mandi",
+        "brand": "Mustika Ratu",
+        "category": "Body Care",
+        "price": 27000,
+        "qty": 3,
+        "subtotal": 81000
+        },
+        {
+        "product_id": "PRD-038",
+        "name": "Saff & Co Eau de Parfum",
+        "brand": "Saff & Co",
+        "category": "Fragrance",
+        "price": 210000,
+        "qty": 1,
+        "subtotal": 210000
+        }
+    ],
+    "subtotal": 500000,
+    "discount_percent": 5,
+    "discount_amount": 25000,
+    "total": 475000,
+    "paid": 475000,
+    "change": 0,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0003",
+    "datetime": "2026-11-06 19:31:43",
+    "customer_name": "Rani Oktaviani",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-043",
+        "name": "Kuas Blush On",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 22000,
+        "qty": 1,
+        "subtotal": 22000
+        },
+        {
+        "product_id": "PRD-041",
+        "name": "Spons Makeup Set",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 16000,
+        "qty": 1,
+        "subtotal": 16000
+        },
+        {
+        "product_id": "PRD-023",
+        "name": "Luxcrime Lip Cream",
+        "brand": "Luxcrime",
+        "category": "Makeup",
+        "price": 55000,
+        "qty": 2,
+        "subtotal": 110000
+        }
+    ],
+    "subtotal": 148000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 148000,
+    "paid": 150000,
+    "change": 2000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0004",
+    "datetime": "2026-11-07 15:27:12",
+    "customer_name": "Eka Putri",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+        {
+        "product_id": "PRD-015",
+        "name": "Emina Cheeky Velvet Matte Lip Cream",
+        "brand": "Emina",
+        "category": "Makeup",
+        "price": 48000,
+        "qty": 3,
+        "subtotal": 144000
+        },
+        {
+        "product_id": "PRD-031",
+        "name": "Makarizo Hair Energy Treatment",
+        "brand": "Makarizo",
+        "category": "Hair Care",
+        "price": 55000,
+        "qty": 3,
+        "subtotal": 165000
+        },
+        {
+        "product_id": "PRD-038",
+        "name": "Saff & Co Eau de Parfum",
+        "brand": "Saff & Co",
+        "category": "Fragrance",
+        "price": 210000,
+        "qty": 2,
+        "subtotal": 420000
+        },
+        {
+        "product_id": "PRD-009",
+        "name": "Emina Ms. Pimple Acne Clear Face Wash",
+        "brand": "Emina",
+        "category": "Skincare",
+        "price": 26000,
+        "qty": 1,
+        "subtotal": 26000
+        },
+        {
+        "product_id": "PRD-039",
+        "name": "Mykonos Eau de Parfum",
+        "brand": "Mykonos",
+        "category": "Fragrance",
+        "price": 105000,
+        "qty": 2,
+        "subtotal": 210000
+        }
+    ],
+    "subtotal": 965000,
+    "discount_percent": 10,
+    "discount_amount": 96500,
+    "total": 868500,
+    "paid": 900000,
+    "change": 31500,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+},
+{
+    "id": "TRX-0005",
+    "datetime": "2026-11-07 18:35:53",
+    "customer_name": "Salsabila Nur",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-033",
+        "name": "Natur Shampoo Aloe Vera",
+        "brand": "Natur",
+        "category": "Hair Care",
+        "price": 32000,
+        "qty": 1,
+        "subtotal": 32000
+        },
+        {
+        "product_id": "PRD-027",
+        "name": "Marina UV White Body Lotion",
+        "brand": "Marina",
+        "category": "Body Care",
+        "price": 22000,
+        "qty": 3,
+        "subtotal": 66000
+        },
+        {
+        "product_id": "PRD-025",
+        "name": "Wardah Lightening Body Lotion",
+        "brand": "Wardah",
+        "category": "Body Care",
+        "price": 32000,
+        "qty": 1,
+        "subtotal": 32000
+        }
+    ],
+    "subtotal": 130000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 130000,
+    "paid": 150000,
+    "change": 20000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0006",
+    "datetime": "2026-11-08 18:56:31",
+    "customer_name": "Maya Anggraini",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-004",
+        "name": "Azarine Hydramax-C Sunscreen Serum",
+        "brand": "Azarine",
+        "category": "Skincare",
+        "price": 60000,
+        "qty": 2,
+        "subtotal": 120000
+        }
+    ],
+    "subtotal": 120000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 120000,
+    "paid": 150000,
+    "change": 30000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+},
+{
+    "id": "TRX-0007",
+    "datetime": "2026-11-09 14:05:35",
+    "customer_name": "Aulia Rahma",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-031",
+        "name": "Makarizo Hair Energy Treatment",
+        "brand": "Makarizo",
+        "category": "Hair Care",
+        "price": 55000,
+        "qty": 2,
+        "subtotal": 110000
+        },
+        {
+        "product_id": "PRD-021",
+        "name": "Purbasari Lipstick Color Matte",
+        "brand": "Purbasari",
+        "category": "Makeup",
+        "price": 35000,
+        "qty": 1,
+        "subtotal": 35000
+        },
+        {
+        "product_id": "PRD-044",
+        "name": "Kuas Foundation",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 24000,
+        "qty": 2,
+        "subtotal": 48000
+        },
+        {
+        "product_id": "PRD-020",
+        "name": "Viva Queen Compact Powder",
+        "brand": "Viva Cosmetics",
+        "category": "Makeup",
+        "price": 22000,
+        "qty": 2,
+        "subtotal": 44000
+        },
+        {
+        "product_id": "PRD-029",
+        "name": "Mustika Ratu Lulur Mandi",
+        "brand": "Mustika Ratu",
+        "category": "Body Care",
+        "price": 27000,
+        "qty": 3,
+        "subtotal": 81000
+        }
+    ],
+    "subtotal": 318000,
+    "discount_percent": 5,
+    "discount_amount": 15900,
+    "total": 302100,
+    "paid": 350000,
+    "change": 47900,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0008",
+    "datetime": "2026-11-09 16:48:49",
+    "customer_name": "Eka Putri",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-034",
+        "name": "Mustika Ratu Hair Tonic",
+        "brand": "Mustika Ratu",
+        "category": "Hair Care",
+        "price": 23000,
+        "qty": 2,
+        "subtotal": 46000
+        },
+        {
+        "product_id": "PRD-014",
+        "name": "Make Over Intense Matte Lip Cream",
+        "brand": "Make Over",
+        "category": "Makeup",
+        "price": 85000,
+        "qty": 3,
+        "subtotal": 255000
+        },
+        {
+        "product_id": "PRD-028",
+        "name": "Citra Hand & Body Lotion",
+        "brand": "Citra",
+        "category": "Body Care",
+        "price": 21000,
+        "qty": 1,
+        "subtotal": 21000
+        },
+        {
+        "product_id": "PRD-040",
+        "name": "Emina Eau de Toilette",
+        "brand": "Emina",
+        "category": "Fragrance",
+        "price": 55000,
+        "qty": 3,
+        "subtotal": 165000
+        },
+        {
+        "product_id": "PRD-022",
+        "name": "Somethinc Copy Paste Breathable Mood Matte Cushion",
+        "brand": "Somethinc",
+        "category": "Makeup",
+        "price": 145000,
+        "qty": 3,
+        "subtotal": 435000
+        }
+    ],
+    "subtotal": 922000,
+    "discount_percent": 10,
+    "discount_amount": 92200,
+    "total": 829800,
+    "paid": 829800,
+    "change": 0,
+    "status": "dibatalkan",
+    "is_demo": true,
+    "cancel_reason": "Pelanggan membatalkan pembelian",
+    "cancel_date": "2026-11-09 17:48:49",
+    "cancelled_by": "admin"
+    },
+    {
+    "id": "TRX-0009",
+    "datetime": "2026-11-09 17:40:04",
+    "customer_name": "Bunga Citra",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+        {
+        "product_id": "PRD-042",
+        "name": "Eyelash Curler",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 19000,
+        "qty": 1,
+        "subtotal": 19000
+        },
+        {
+        "product_id": "PRD-012",
+        "name": "Make Over Powerstay Matte Powder Foundation",
+        "brand": "Make Over",
+        "category": "Makeup",
+        "price": 145000,
+        "qty": 3,
+        "subtotal": 435000
+        }
+    ],
+    "subtotal": 454000,
+    "discount_percent": 5,
+    "discount_amount": 22700,
+    "total": 431300,
+    "paid": 450000,
+    "change": 18700,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0010",
+    "datetime": "2026-11-10 14:23:29",
+    "customer_name": "Olivia Rahayu",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-031",
+        "name": "Makarizo Hair Energy Treatment",
+        "brand": "Makarizo",
+        "category": "Hair Care",
+        "price": 55000,
+        "qty": 1,
+        "subtotal": 55000
+        },
+        {
+        "product_id": "PRD-044",
+        "name": "Kuas Foundation",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 24000,
+        "qty": 1,
+        "subtotal": 24000
+        }
+    ],
+    "subtotal": 79000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 79000,
+    "paid": 100000,
+    "change": 21000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0011",
+    "datetime": "2026-11-11 10:45:39",
+    "customer_name": "Qonita Zahra",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-011",
+        "name": "Viva Milk Cleanser",
+        "brand": "Viva Cosmetics",
+        "category": "Skincare",
+        "price": 14000,
+        "qty": 1,
+        "subtotal": 14000
+        },
+        {
+        "product_id": "PRD-043",
+        "name": "Kuas Blush On",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 22000,
+        "qty": 2,
+        "subtotal": 44000
+        }
+    ],
+    "subtotal": 58000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 58000,
+    "paid": 58000,
+    "change": 0,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0012",
+    "datetime": "2026-11-11 13:35:51",
+    "customer_name": "Cindy Maharani",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+        {
+        "product_id": "PRD-020",
+        "name": "Viva Queen Compact Powder",
+        "brand": "Viva Cosmetics",
+        "category": "Makeup",
+        "price": 22000,
+        "qty": 2,
+        "subtotal": 44000
+        },
+        {
+        "product_id": "PRD-012",
+        "name": "Make Over Powerstay Matte Powder Foundation",
+        "brand": "Make Over",
+        "category": "Makeup",
+        "price": 145000,
+        "qty": 2,
+        "subtotal": 290000
+        },
+        {
+        "product_id": "PRD-023",
+        "name": "Luxcrime Lip Cream",
+        "brand": "Luxcrime",
+        "category": "Makeup",
+        "price": 55000,
+        "qty": 2,
+        "subtotal": 110000
+        },
+        {
+        "product_id": "PRD-017",
+        "name": "Hanasui Eyebrow Pencil",
+        "brand": "Hanasui",
+        "category": "Makeup",
+        "price": 19000,
+        "qty": 2,
+        "subtotal": 38000
+        }
+    ],
+    "subtotal": 482000,
+    "discount_percent": 5,
+    "discount_amount": 24100,
+    "total": 457900,
+    "paid": 500000,
+    "change": 42100,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0013",
+    "datetime": "2026-11-12 10:56:14",
+    "customer_name": "Qonita Zahra",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+        {
+        "product_id": "PRD-029",
+        "name": "Mustika Ratu Lulur Mandi",
+        "brand": "Mustika Ratu",
+        "category": "Body Care",
+        "price": 27000,
+        "qty": 1,
+        "subtotal": 27000
+        },
+        {
+        "product_id": "PRD-008",
+        "name": "Emina Sun Battle SPF30",
+        "brand": "Emina",
+        "category": "Skincare",
+        "price": 38000,
+        "qty": 1,
+        "subtotal": 38000
+        },
+        {
+        "product_id": "PRD-034",
+        "name": "Mustika Ratu Hair Tonic",
+        "brand": "Mustika Ratu",
+        "category": "Hair Care",
+        "price": 23000,
+        "qty": 1,
+        "subtotal": 23000
+        },
+        {
+        "product_id": "PRD-018",
+        "name": "Implora Urban Lip Cream",
+        "brand": "Implora",
+        "category": "Makeup",
+        "price": 23000,
+        "qty": 1,
+        "subtotal": 23000
+        }
+    ],
+    "subtotal": 111000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 111000,
+    "paid": 150000,
+    "change": 39000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0014",
+    "datetime": "2026-11-12 17:44:30",
+    "customer_name": "Umi Kalsum",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+        {
+        "product_id": "PRD-027",
+        "name": "Marina UV White Body Lotion",
+        "brand": "Marina",
+        "category": "Body Care",
+        "price": 22000,
+        "qty": 1,
+        "subtotal": 22000
+        },
+        {
+        "product_id": "PRD-035",
+        "name": "Sariayu Hair Mask",
+        "brand": "Sariayu",
+        "category": "Hair Care",
+        "price": 45000,
+        "qty": 1,
+        "subtotal": 45000
+        },
+        {
+        "product_id": "PRD-043",
+        "name": "Kuas Blush On",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 22000,
+        "qty": 2,
+        "subtotal": 44000
+        }
+    ],
+    "subtotal": 111000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 111000,
+    "paid": 150000,
+    "change": 39000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0015",
+    "datetime": "2026-11-13 10:07:18",
+    "customer_name": "Rani Oktaviani",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+        {
+        "product_id": "PRD-035",
+        "name": "Sariayu Hair Mask",
+        "brand": "Sariayu",
+        "category": "Hair Care",
+        "price": 45000,
+        "qty": 3,
+        "subtotal": 135000
+        },
+        {
+        "product_id": "PRD-014",
+        "name": "Make Over Intense Matte Lip Cream",
+        "brand": "Make Over",
+        "category": "Makeup",
+        "price": 85000,
+        "qty": 3,
+        "subtotal": 255000
+        },
+        {
+        "product_id": "PRD-008",
+        "name": "Emina Sun Battle SPF30",
+        "brand": "Emina",
+        "category": "Skincare",
+        "price": 38000,
+        "qty": 3,
+        "subtotal": 114000
+        },
+        {
+        "product_id": "PRD-040",
+        "name": "Emina Eau de Toilette",
+        "brand": "Emina",
+        "category": "Fragrance",
+        "price": 55000,
+        "qty": 1,
+        "subtotal": 55000
+        },
+        {
+        "product_id": "PRD-018",
+        "name": "Implora Urban Lip Cream",
+        "brand": "Implora",
+        "category": "Makeup",
+        "price": 23000,
+        "qty": 3,
+        "subtotal": 69000
+        }
+    ],
+    "subtotal": 628000,
+    "discount_percent": 10,
+    "discount_amount": 62800,
+    "total": 565200,
+    "paid": 565200,
+    "change": 0,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0016",
+    "datetime": "2026-11-13 18:35:26",
+    "customer_name": "Vina Melati",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+        {
+        "product_id": "PRD-009",
+        "name": "Emina Ms. Pimple Acne Clear Face Wash",
+        "brand": "Emina",
+        "category": "Skincare",
+        "price": 26000,
+        "qty": 1,
+        "subtotal": 26000
+        },
+        {
+        "product_id": "PRD-007",
+        "name": "Emina Bright Stuff Face Wash",
+        "brand": "Emina",
+        "category": "Skincare",
+        "price": 25000,
+        "qty": 3,
+        "subtotal": 75000
+        },
+        {
+        "product_id": "PRD-017",
+        "name": "Hanasui Eyebrow Pencil",
+        "brand": "Hanasui",
+        "category": "Makeup",
+        "price": 19000,
+        "qty": 1,
+        "subtotal": 19000
+        },
+        {
+        "product_id": "PRD-028",
+        "name": "Citra Hand & Body Lotion",
+        "brand": "Citra",
+        "category": "Body Care",
+        "price": 21000,
+        "qty": 2,
+        "subtotal": 42000
+        },
+        {
+        "product_id": "PRD-011",
+        "name": "Viva Milk Cleanser",
+        "brand": "Viva Cosmetics",
+        "category": "Skincare",
+        "price": 14000,
+        "qty": 3,
+        "subtotal": 42000
+        }
+    ],
+    "subtotal": 204000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 204000,
+    "paid": 250000,
+    "change": 46000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0017",
+    "datetime": "2026-11-14 12:49:08",
+    "customer_name": "Qonita Zahra",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-018",
+        "name": "Implora Urban Lip Cream",
+        "brand": "Implora",
+        "category": "Makeup",
+        "price": 23000,
+        "qty": 2,
+        "subtotal": 46000
+        },
+        {
+        "product_id": "PRD-038",
+        "name": "Saff & Co Eau de Parfum",
+        "brand": "Saff & Co",
+        "category": "Fragrance",
+        "price": 210000,
+        "qty": 2,
+        "subtotal": 420000
+        },
+        {
+        "product_id": "PRD-005",
+        "name": "Somethinc Niacinamide + Moisture Sabi Beet Serum",
+        "brand": "Somethinc",
+        "category": "Skincare",
+        "price": 98000,
+        "qty": 1,
+        "subtotal": 98000
+        }
+    ],
+    "subtotal": 564000,
+    "discount_percent": 10,
+    "discount_amount": 56400,
+    "total": 507600,
+    "paid": 507600,
+    "change": 0,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0018",
+    "datetime": "2026-11-14 13:01:54",
+    "customer_name": "Aulia Rahma",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-017",
+        "name": "Hanasui Eyebrow Pencil",
+        "brand": "Hanasui",
+        "category": "Makeup",
+        "price": 19000,
+        "qty": 1,
+        "subtotal": 19000
+        },
+        {
+        "product_id": "PRD-027",
+        "name": "Marina UV White Body Lotion",
+        "brand": "Marina",
+        "category": "Body Care",
+        "price": 22000,
+        "qty": 1,
+        "subtotal": 22000
+        },
+        {
+        "product_id": "PRD-001",
+        "name": "Wardah Lightening Day Cream",
+        "brand": "Wardah",
+        "category": "Skincare",
+        "price": 38000,
+        "qty": 1,
+        "subtotal": 38000
+        },
+        {
+        "product_id": "PRD-004",
+        "name": "Azarine Hydramax-C Sunscreen Serum",
+        "brand": "Azarine",
+        "category": "Skincare",
+        "price": 60000,
+        "qty": 2,
+        "subtotal": 120000
+        }
+    ],
+    "subtotal": 199000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 199000,
+    "paid": 199000,
+    "change": 0,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0019",
+    "datetime": "2026-11-14 16:15:00",
+    "customer_name": "Kirana Larasati",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+      {
+        "product_id": "PRD-039",
+        "name": "Mykonos Eau de Parfum",
+        "brand": "Mykonos",
+        "category": "Fragrance",
+        "price": 105000,
+        "qty": 1,
+        "subtotal": 105000
+      },
+      {
+        "product_id": "PRD-041",
+        "name": "Spons Makeup Set",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 16000,
+        "qty": 2,
+        "subtotal": 32000
+      },
+      {
+        "product_id": "PRD-042",
+        "name": "Eyelash Curler",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 19000,
+        "qty": 2,
+        "subtotal": 38000
+      },
+      {
+        "product_id": "PRD-040",
+        "name": "Emina Eau de Toilette",
+        "brand": "Emina",
+        "category": "Fragrance",
+        "price": 55000,
+        "qty": 3,
+        "subtotal": 165000
+      }
+    ],
+    "subtotal": 340000,
+    "discount_percent": 5,
+    "discount_amount": 17000,
+    "total": 323000,
+    "paid": 323000,
+    "change": 0,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+  },
+  {
+    "id": "TRX-0020",
+    "datetime": "2026-11-14 17:31:55",
+    "customer_name": "Nadia Putri",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+      {
+        "product_id": "PRD-044",
+        "name": "Kuas Foundation",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 24000,
+        "qty": 2,
+        "subtotal": 48000
+      }
+    ],
+    "subtotal": 48000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 48000,
+    "paid": 50000,
+    "change": 2000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+  },
+  {
+    "id": "TRX-0021",
+    "datetime": "2026-11-15 13:18:29",
+    "customer_name": "Maya Anggraini",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+      {
+        "product_id": "PRD-023",
+        "name": "Luxcrime Lip Cream",
+        "brand": "Luxcrime",
+        "category": "Makeup",
+        "price": 55000,
+        "qty": 1,
+        "subtotal": 55000
+      },
+      {
+        "product_id": "PRD-004",
+        "name": "Azarine Hydramax-C Sunscreen Serum",
+        "brand": "Azarine",
+        "category": "Skincare",
+        "price": 60000,
+        "qty": 2,
+        "subtotal": 120000
+      },
+      {
+        "product_id": "PRD-028",
+        "name": "Citra Hand & Body Lotion",
+        "brand": "Citra",
+        "category": "Body Care",
+        "price": 21000,
+        "qty": 3,
+        "subtotal": 63000
+      }
+    ],
+    "subtotal": 238000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 238000,
+    "paid": 250000,
+    "change": 12000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+  },
+  {
+    "id": "TRX-0022",
+    "datetime": "2026-11-15 13:35:25",
+    "customer_name": "Jihan Aulia",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+      {
+        "product_id": "PRD-021",
+        "name": "Purbasari Lipstick Color Matte",
+        "brand": "Purbasari",
+        "category": "Makeup",
+        "price": 35000,
+        "qty": 2,
+        "subtotal": 70000
+      },
+      {
+        "product_id": "PRD-038",
+        "name": "Saff & Co Eau de Parfum",
+        "brand": "Saff & Co",
+        "category": "Fragrance",
+        "price": 210000,
+        "qty": 1,
+        "subtotal": 210000
+      },
+      {
+        "product_id": "PRD-002",
+        "name": "Wardah Lightening Face Wash",
+        "brand": "Wardah",
+        "category": "Skincare",
+        "price": 30000,
+        "qty": 3,
+        "subtotal": 90000
+      },
+      {
+        "product_id": "PRD-035",
+        "name": "Sariayu Hair Mask",
+        "brand": "Sariayu",
+        "category": "Hair Care",
+        "price": 45000,
+        "qty": 1,
+        "subtotal": 45000
+      }
+    ],
+    "subtotal": 415000,
+    "discount_percent": 5,
+    "discount_amount": 20750,
+    "total": 394250,
+    "paid": 400000,
+    "change": 5750,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+  },
+  {
+    "id": "TRX-0023",
+    "datetime": "2026-11-16 17:51:01",
+    "customer_name": "Fitri Handayani",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+      {
+        "product_id": "PRD-008",
+        "name": "Emina Sun Battle SPF30",
+        "brand": "Emina",
+        "category": "Skincare",
+        "price": 38000,
+        "qty": 3,
+        "subtotal": 114000
+      },
+      {
+        "product_id": "PRD-003",
+        "name": "Azarine Hydrasoothe Sunscreen Gel SPF45",
+        "brand": "Azarine",
+        "category": "Skincare",
+        "price": 55000,
+        "qty": 3,
+        "subtotal": 165000
+      },
+      {
+        "product_id": "PRD-009",
+        "name": "Emina Ms. Pimple Acne Clear Face Wash",
+        "brand": "Emina",
+        "category": "Skincare",
+        "price": 26000,
+        "qty": 3,
+        "subtotal": 78000
+      },
+      {
+        "product_id": "PRD-034",
+        "name": "Mustika Ratu Hair Tonic",
+        "brand": "Mustika Ratu",
+        "category": "Hair Care",
+        "price": 23000,
+        "qty": 2,
+        "subtotal": 46000
+      },
+      {
+        "product_id": "PRD-023",
+        "name": "Luxcrime Lip Cream",
+        "brand": "Luxcrime",
+        "category": "Makeup",
+        "price": 55000,
+        "qty": 1,
+        "subtotal": 55000
+      }
+    ],
+    "subtotal": 458000,
+    "discount_percent": 5,
+    "discount_amount": 22900,
+    "total": 435100,
+    "paid": 450000,
+    "change": 14900,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+  },
+  {
+    "id": "TRX-0024",
+    "datetime": "2026-11-17 16:32:49",
+    "customer_name": "Lia Amelia",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+      {
+        "product_id": "PRD-025",
+        "name": "Wardah Lightening Body Lotion",
+        "brand": "Wardah",
+        "category": "Body Care",
+        "price": 32000,
+        "qty": 1,
+        "subtotal": 32000
+      },
+      {
+        "product_id": "PRD-016",
+        "name": "Hanasui Mattedorable Lip Cream",
+        "brand": "Hanasui",
+        "category": "Makeup",
+        "price": 29000,
+        "qty": 1,
+        "subtotal": 29000
+      },
+      {
+        "product_id": "PRD-027",
+        "name": "Marina UV White Body Lotion",
+        "brand": "Marina",
+        "category": "Body Care",
+        "price": 22000,
+        "qty": 1,
+        "subtotal": 22000
+      },
+      {
+        "product_id": "PRD-043",
+        "name": "Kuas Blush On",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 22000,
+        "qty": 3,
+        "subtotal": 66000
+      }
+    ],
+    "subtotal": 149000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 149000,
+    "paid": 149000,
+    "change": 0,
+    "status": "dibatalkan",
+    "is_demo": true,
+    "cancel_reason": "Salah input produk",
+    "cancel_date": "2026-11-17 17:32:49",
+    "cancelled_by": "admin"
+  },
+  {
+    "id": "TRX-0025",
+    "datetime": "2026-11-18 17:59:31",
+    "customer_name": "Intan Pertiwi",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+      {
+        "product_id": "PRD-015",
+        "name": "Emina Cheeky Velvet Matte Lip Cream",
+        "brand": "Emina",
+        "category": "Makeup",
+        "price": 48000,
+        "qty": 1,
+        "subtotal": 48000
+      },
+      {
+        "product_id": "PRD-002",
+        "name": "Wardah Lightening Face Wash",
+        "brand": "Wardah",
+        "category": "Skincare",
+        "price": 30000,
+        "qty": 2,
+        "subtotal": 60000
+      }
+    ],
+    "subtotal": 108000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 108000,
+    "paid": 150000,
+    "change": 42000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+  },
+  {
+    "id": "TRX-0026",
+    "datetime": "2026-11-18 19:30:45",
+    "customer_name": "Intan Pertiwi",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+      {
+        "product_id": "PRD-009",
+        "name": "Emina Ms. Pimple Acne Clear Face Wash",
+        "brand": "Emina",
+        "category": "Skincare",
+        "price": 26000,
+        "qty": 1,
+        "subtotal": 26000
+      },
+      {
+        "product_id": "PRD-041",
+        "name": "Spons Makeup Set",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 16000,
+        "qty": 1,
+        "subtotal": 16000
+      },
+      {
+        "product_id": "PRD-038",
+        "name": "Saff & Co Eau de Parfum",
+        "brand": "Saff & Co",
+        "category": "Fragrance",
+        "price": 210000,
+        "qty": 3,
+        "subtotal": 630000
+      }
+    ],
+    "subtotal": 672000,
+    "discount_percent": 10,
+    "discount_amount": 67200,
+    "total": 604800,
+    "paid": 604800,
+    "change": 0,
+    "status": "dibatalkan",
+    "is_demo": true,
+    "cancel_reason": "Produk dikembalikan pelanggan",
+    "cancel_date": "2026-11-18 20:30:45",
+    "cancelled_by": "admin"
+  },
+  {
+    "id": "TRX-0027",
+    "datetime": "2026-11-19 10:25:57",
+    "customer_name": "Kirana Larasati",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+      {
+        "product_id": "PRD-021",
+        "name": "Purbasari Lipstick Color Matte",
+        "brand": "Purbasari",
+        "category": "Makeup",
+        "price": 35000,
+        "qty": 1,
+        "subtotal": 35000
+      },
+      {
+        "product_id": "PRD-004",
+        "name": "Azarine Hydramax-C Sunscreen Serum",
+        "brand": "Azarine",
+        "category": "Skincare",
+        "price": 60000,
+        "qty": 2,
+        "subtotal": 120000
+      },
+      {
+        "product_id": "PRD-043",
+        "name": "Kuas Blush On",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 22000,
+        "qty": 1,
+        "subtotal": 22000
+      },
+      {
+        "product_id": "PRD-001",
+        "name": "Wardah Lightening Day Cream",
+        "brand": "Wardah",
+        "category": "Skincare",
+        "price": 38000,
+        "qty": 1,
+        "subtotal": 38000
+      },
+      {
+        "product_id": "PRD-041",
+        "name": "Spons Makeup Set",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 16000,
+        "qty": 3,
+        "subtotal": 48000
+      }
+    ],
+    "subtotal": 263000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 263000,
+    "paid": 300000,
+    "change": 37000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+  },
+  {
+    "id": "TRX-0028",
+    "datetime": "2026-11-19 16:09:30",
+    "customer_name": "Maya Anggraini",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+      {
+        "product_id": "PRD-015",
+        "name": "Emina Cheeky Velvet Matte Lip Cream",
+        "brand": "Emina",
+        "category": "Makeup",
+        "price": 48000,
+        "qty": 2,
+        "subtotal": 96000
+      },
+      {
+        "product_id": "PRD-036",
+        "name": "Wardah Eau de Parfum",
+        "brand": "Wardah",
+        "category": "Fragrance",
+        "price": 80000,
+        "qty": 1,
+        "subtotal": 80000
+      },
+      {
+        "product_id": "PRD-018",
+        "name": "Implora Urban Lip Cream",
+        "brand": "Implora",
+        "category": "Makeup",
+        "price": 23000,
+        "qty": 2,
+        "subtotal": 46000
+      }
+    ],
+    "subtotal": 222000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 222000,
+    "paid": 250000,
+    "change": 28000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+  },
+  {
+    "id": "TRX-0029",
+    "datetime": "2026-11-19 18:59:30",
+    "customer_name": "Rani Oktaviani",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+      {
+        "product_id": "PRD-044",
+        "name": "Kuas Foundation",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 24000,
+        "qty": 1,
+        "subtotal": 24000
+      },
+      {
+        "product_id": "PRD-038",
+        "name": "Saff & Co Eau de Parfum",
+        "brand": "Saff & Co",
+        "category": "Fragrance",
+        "price": 210000,
+        "qty": 3,
+        "subtotal": 630000
+      },
+      {
+        "product_id": "PRD-020",
+        "name": "Viva Queen Compact Powder",
+        "brand": "Viva Cosmetics",
+        "category": "Makeup",
+        "price": 22000,
+        "qty": 2,
+        "subtotal": 44000
+      },
+      {
+        "product_id": "PRD-013",
+        "name": "Make Over Powerstay Demi-Matte Cover Foundation",
+        "brand": "Make Over",
+        "category": "Makeup",
+        "price": 170000,
+        "qty": 1,
+        "subtotal": 170000
+      }
+    ],
+    "subtotal": 868000,
+    "discount_percent": 10,
+    "discount_amount": 86800,
+    "total": 781200,
+    "paid": 800000,
+    "change": 18800,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+  },
+  {
+    "id": "TRX-0030",
+    "datetime": "2026-11-20 17:16:54",
+    "customer_name": "Lia Amelia",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+      {
+        "product_id": "PRD-027",
+        "name": "Marina UV White Body Lotion",
+        "brand": "Marina",
+        "category": "Body Care",
+        "price": 22000,
+        "qty": 2,
+        "subtotal": 44000
+      },
+      {
+        "product_id": "PRD-003",
+        "name": "Azarine Hydrasoothe Sunscreen Gel SPF45",
+        "brand": "Azarine",
+        "category": "Skincare",
+        "price": 55000,
+        "qty": 2,
+        "subtotal": 110000
+      },
+      {
+        "product_id": "PRD-041",
+        "name": "Spons Makeup Set",
+        "brand": "Aksesoris Lokal",
+        "category": "Beauty Tools",
+        "price": 16000,
+        "qty": 3,
+        "subtotal": 48000
+        },
+        {
+        "product_id": "PRD-012",
+        "name": "Make Over Powerstay Matte Powder Foundation",
+        "brand": "Make Over",
+        "category": "Makeup",
+        "price": 145000,
+        "qty": 3,
+        "subtotal": 435000
+        },
+        {
+        "product_id": "PRD-006",
+        "name": "Somethinc Holyshield Sunscreen Gel SPF50+",
+        "brand": "Somethinc",
+        "category": "Skincare",
+        "price": 95000,
+        "qty": 2,
+        "subtotal": 190000
+        }
+    ],
+    "subtotal": 827000,
+    "discount_percent": 10,
+    "discount_amount": 82700,
+    "total": 744300,
+    "paid": 744300,
+    "change": 0,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0031",
+    "datetime": "2026-11-21 12:16:44",
+    "customer_name": "Aulia Rahma",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-014",
+        "name": "Make Over Intense Matte Lip Cream",
+        "brand": "Make Over",
+        "category": "Makeup",
+        "price": 85000,
+        "qty": 2,
+        "subtotal": 170000
+        },
+        {
+        "product_id": "PRD-038",
+        "name": "Saff & Co Eau de Parfum",
+        "brand": "Saff & Co",
+        "category": "Fragrance",
+        "price": 210000,
+        "qty": 2,
+        "subtotal": 420000
+        },
+        {
+        "product_id": "PRD-020",
+        "name": "Viva Queen Compact Powder",
+        "brand": "Viva Cosmetics",
+        "category": "Makeup",
+        "price": 22000,
+        "qty": 3,
+        "subtotal": 66000
+        },
+        {
+        "product_id": "PRD-037",
+        "name": "HMNS Genie Eau de Parfum",
+        "brand": "HMNS",
+        "category": "Fragrance",
+        "price": 195000,
+        "qty": 3,
+        "subtotal": 585000
+        },
+        {
+        "product_id": "PRD-003",
+        "name": "Azarine Hydrasoothe Sunscreen Gel SPF45",
+        "brand": "Azarine",
+        "category": "Skincare",
+        "price": 55000,
+        "qty": 3,
+        "subtotal": 165000
+        }
+    ],
+    "subtotal": 1406000,
+    "discount_percent": 10,
+    "discount_amount": 140600,
+    "total": 1265400,
+    "paid": 1300000,
+    "change": 34600,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0032",
+    "datetime": "2026-11-21 14:51:24",
+    "customer_name": "Cindy Maharani",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-025",
+        "name": "Wardah Lightening Body Lotion",
+        "brand": "Wardah",
+        "category": "Body Care",
+        "price": 32000,
+        "qty": 3,
+        "subtotal": 96000
+        },
+        {
+        "product_id": "PRD-022",
+        "name": "Somethinc Copy Paste Breathable Mood Matte Cushion",
+        "brand": "Somethinc",
+        "category": "Makeup",
+        "price": 145000,
+        "qty": 2,
+        "subtotal": 290000
+        }
+    ],
+    "subtotal": 386000,
+    "discount_percent": 5,
+    "discount_amount": 19300,
+    "total": 366700,
+    "paid": 400000,
+    "change": 33300,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0033",
+    "datetime": "2026-11-22 12:25:16",
+    "customer_name": "Fitri Handayani",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-019",
+        "name": "Implora Eyebrow Pencil",
+        "brand": "Implora",
+        "category": "Makeup",
+        "price": 16000,
+        "qty": 1,
+        "subtotal": 16000
+        },
+        {
+        "product_id": "PRD-035",
+        "name": "Sariayu Hair Mask",
+        "brand": "Sariayu",
+        "category": "Hair Care",
+        "price": 45000,
+        "qty": 2,
+        "subtotal": 90000
+        },
+        {
+        "product_id": "PRD-023",
+        "name": "Luxcrime Lip Cream",
+        "brand": "Luxcrime",
+        "category": "Makeup",
+        "price": 55000,
+        "qty": 1,
+        "subtotal": 55000
+        }
+    ],
+    "subtotal": 161000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 161000,
+    "paid": 200000,
+    "change": 39000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0034",
+    "datetime": "2026-11-23 13:00:02",
+    "customer_name": "Tiara Andini",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-028",
+        "name": "Citra Hand & Body Lotion",
+        "brand": "Citra",
+        "category": "Body Care",
+        "price": 21000,
+        "qty": 3,
+        "subtotal": 63000
+        },
+        {
+        "product_id": "PRD-023",
+        "name": "Luxcrime Lip Cream",
+        "brand": "Luxcrime",
+        "category": "Makeup",
+        "price": 55000,
+        "qty": 3,
+        "subtotal": 165000
+        },
+        {
+        "product_id": "PRD-035",
+        "name": "Sariayu Hair Mask",
+        "brand": "Sariayu",
+        "category": "Hair Care",
+        "price": 45000,
+        "qty": 1,
+        "subtotal": 45000
+        },
+        {
+        "product_id": "PRD-011",
+        "name": "Viva Milk Cleanser",
+        "brand": "Viva Cosmetics",
+        "category": "Skincare",
+        "price": 14000,
+        "qty": 1,
+        "subtotal": 14000
+        }
+    ],
+    "subtotal": 287000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 287000,
+    "paid": 300000,
+    "change": 13000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0035",
+    "datetime": "2026-11-25 10:40:44",
+    "customer_name": "Fitri Handayani",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-008",
+        "name": "Emina Sun Battle SPF30",
+        "brand": "Emina",
+        "category": "Skincare",
+        "price": 38000,
+        "qty": 3,
+        "subtotal": 114000
+        }
+    ],
+    "subtotal": 114000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 114000,
+    "paid": 150000,
+    "change": 36000,
+    "status": "dibatalkan",
+    "is_demo": true,
+    "cancel_reason": "Pembayaran tidak jadi",
+    "cancel_date": "2026-11-25 11:40:44",
+    "cancelled_by": "admin"
+    },
+    {
+    "id": "TRX-0036",
+    "datetime": "2026-11-28 19:45:45",
+    "customer_name": "Lia Amelia",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-024",
+        "name": "Dear Me Beauty Lip Cream",
+        "brand": "Dear Me Beauty",
+        "category": "Makeup",
+        "price": 55000,
+        "qty": 2,
+        "subtotal": 110000
+        }
+    ],
+    "subtotal": 110000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 110000,
+    "paid": 110000,
+    "change": 0,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0037",
+    "datetime": "2026-11-28 19:56:38",
+    "customer_name": "Tiara Andini",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-016",
+        "name": "Hanasui Mattedorable Lip Cream",
+        "brand": "Hanasui",
+        "category": "Makeup",
+        "price": 29000,
+        "qty": 1,
+        "subtotal": 29000
+        },
+        {
+        "product_id": "PRD-009",
+        "name": "Emina Ms. Pimple Acne Clear Face Wash",
+        "brand": "Emina",
+        "category": "Skincare",
+        "price": 26000,
+        "qty": 3,
+        "subtotal": 78000
+        },
+        {
+        "product_id": "PRD-007",
+        "name": "Emina Bright Stuff Face Wash",
+        "brand": "Emina",
+        "category": "Skincare",
+        "price": 25000,
+        "qty": 1,
+        "subtotal": 25000
+        },
+        {
+        "product_id": "PRD-021",
+        "name": "Purbasari Lipstick Color Matte",
+        "brand": "Purbasari",
+        "category": "Makeup",
+        "price": 35000,
+        "qty": 2,
+        "subtotal": 70000
+        },
+        {
+        "product_id": "PRD-032",
+        "name": "Sunsilk Black Shine Shampoo",
+        "brand": "Sunsilk",
+        "category": "Hair Care",
+        "price": 29000,
+        "qty": 2,
+        "subtotal": 58000
+        }
+    ],
+    "subtotal": 260000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 260000,
+    "paid": 300000,
+    "change": 40000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0038",
+    "datetime": "2026-11-29 14:32:32",
+    "customer_name": "Lia Amelia",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+        {
+        "product_id": "PRD-032",
+        "name": "Sunsilk Black Shine Shampoo",
+        "brand": "Sunsilk",
+        "category": "Hair Care",
+        "price": 29000,
+        "qty": 1,
+        "subtotal": 29000
+        },
+        {
+        "product_id": "PRD-008",
+        "name": "Emina Sun Battle SPF30",
+        "brand": "Emina",
+        "category": "Skincare",
+        "price": 38000,
+        "qty": 2,
+        "subtotal": 76000
+        },
+        {
+        "product_id": "PRD-036",
+        "name": "Wardah Eau de Parfum",
+        "brand": "Wardah",
+        "category": "Fragrance",
+        "price": 80000,
+        "qty": 3,
+        "subtotal": 240000
+        },
+        {
+        "product_id": "PRD-034",
+        "name": "Mustika Ratu Hair Tonic",
+        "brand": "Mustika Ratu",
+        "category": "Hair Care",
+        "price": 23000,
+        "qty": 2,
+        "subtotal": 46000
+        }
+    ],
+    "subtotal": 391000,
+    "discount_percent": 5,
+    "discount_amount": 19550,
+    "total": 371450,
+    "paid": 400000,
+    "change": 28550,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0039",
+    "datetime": "2026-11-29 15:32:51",
+    "customer_name": "Cindy Maharani",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+        {
+        "product_id": "PRD-006",
+        "name": "Somethinc Holyshield Sunscreen Gel SPF50+",
+        "brand": "Somethinc",
+        "category": "Skincare",
+        "price": 95000,
+        "qty": 2,
+        "subtotal": 190000
+        }
+    ],
+    "subtotal": 190000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 190000,
+    "paid": 200000,
+    "change": 10000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0040",
+    "datetime": "2026-12-02 00:01:00",
+    "customer_name": "Vina Melati",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+        {
+        "product_id": "PRD-011",
+        "name": "Viva Milk Cleanser",
+        "brand": "Viva Cosmetics",
+        "category": "Skincare",
+        "price": 14000,
+        "qty": 2,
+        "subtotal": 28000
+        },
+        {
+        "product_id": "PRD-021",
+        "name": "Purbasari Lipstick Color Matte",
+        "brand": "Purbasari",
+        "category": "Makeup",
+        "price": 35000,
+        "qty": 3,
+        "subtotal": 105000
+        }
+    ],
+    "subtotal": 133000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 133000,
+    "paid": 150000,
+    "change": 17000,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0041",
+    "datetime": "2026-12-02 00:01:00",
+    "customer_name": "Vina Melati",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+        {
+        "product_id": "PRD-026",
+        "name": "Sariayu Putih Langsat Body Scrub",
+        "brand": "Sariayu",
+        "category": "Body Care",
+        "price": 42000,
+        "qty": 2,
+        "subtotal": 84000
+        },
+        {
+        "product_id": "PRD-021",
+        "name": "Purbasari Lipstick Color Matte",
+        "brand": "Purbasari",
+        "category": "Makeup",
+        "price": 35000,
+        "qty": 1,
+        "subtotal": 35000
+        },
+        {
+        "product_id": "PRD-012",
+        "name": "Make Over Powerstay Matte Powder Foundation",
+        "brand": "Make Over",
+        "category": "Makeup",
+        "price": 145000,
+        "qty": 3,
+        "subtotal": 435000
+        },
+        {
+        "product_id": "PRD-013",
+        "name": "Make Over Powerstay Demi-Matte Cover Foundation",
+        "brand": "Make Over",
+        "category": "Makeup",
+        "price": 170000,
+        "qty": 2,
+        "subtotal": 340000
+        }
+    ],
+    "subtotal": 894000,
+    "discount_percent": 10,
+    "discount_amount": 89400,
+    "total": 804600,
+    "paid": 850000,
+    "change": 45400,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    },
+    {
+    "id": "TRX-0042",
+    "datetime": "2026-12-02 00:01:00",
+    "customer_name": "Nadia Putri",
+    "cashier_username": "kasir02",
+    "cashier_name": "Kasir Raka",
+    "items": [
+        {
+        "product_id": "PRD-025",
+        "name": "Wardah Lightening Body Lotion",
+        "brand": "Wardah",
+        "category": "Body Care",
+        "price": 32000,
+        "qty": 3,
+        "subtotal": 96000
+        },
+        {
+        "product_id": "PRD-014",
+        "name": "Make Over Intense Matte Lip Cream",
+        "brand": "Make Over",
+        "category": "Makeup",
+        "price": 85000,
+        "qty": 3,
+        "subtotal": 255000
+        },
+        {
+        "product_id": "PRD-010",
+        "name": "Purbasari Hyaluronic Acid Moisturizer",
+        "brand": "Purbasari",
+        "category": "Skincare",
+        "price": 33000,
+        "qty": 1,
+        "subtotal": 33000
+        },
+        {
+        "product_id": "PRD-029",
+        "name": "Mustika Ratu Lulur Mandi",
+        "brand": "Mustika Ratu",
+        "category": "Body Care",
+        "price": 27000,
+        "qty": 2,
+        "subtotal": 54000
+        },
+        {
+        "product_id": "PRD-037",
+        "name": "HMNS Genie Eau de Parfum",
+        "brand": "HMNS",
+        "category": "Fragrance",
+        "price": 195000,
+        "qty": 2,
+        "subtotal": 390000
+        }
+    ],
+    "subtotal": 828000,
+    "discount_percent": 10,
+    "discount_amount": 82800,
+    "total": 745200,
+    "paid": 750000,
+    "change": 4800,
+    "status": "berhasil",
+    "is_demo": true,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
+    }
+]

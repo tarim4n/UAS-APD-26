@@ -1,0 +1,26 @@
+[
+    {
+    "id": "CAT-001",
+    "name": "Skincare"
+    },
+    {
+    "id": "CAT-002",
+    "name": "Makeup"
+    },
+    {
+    "id": "CAT-003",
+    "name": "Body Care"
+    },
+    {
+    "id": "CAT-004",
+    "name": "Hair Care"
+    },
+    {
+    "id": "CAT-005",
+    "name": "Fragrance"
+    },
+    {
+    "id": "CAT-006",
+    "name": "Beauty Tools"
+    }
+]

@@ -1,10 +1,7 @@
-# =====================================================
-# BLUSHÉ - Beauty Store Management System
-# File utama: jalankan dengan  python main.py
-# =====================================================
+
 from utils.database import check_data_files
 from utils.helpers import (clear_terminal, pause, print_title, print_menu,
-                           show_error, show_info, show_success)
+show_error, show_info, show_success)
 from utils.validation import input_choice, input_yes_no
 from modules.auth import login
 from modules.dashboard import show_admin_dashboard, show_cashier_dashboard
@@ -95,7 +92,7 @@ def main():
             break
         user = login()
         if user is None:
-            break                       # 3 kali salah -> program ditutup
+            break                       
         if user["role"] == "admin":
             admin_menu(user)
         else:
