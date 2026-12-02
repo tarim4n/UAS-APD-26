@@ -18,9 +18,9 @@
     "category": "Skincare",
     "cost_price": 22000,
     "price": 30000,
-    "stock": 55,
+    "stock": 52,
     "min_stock": 10,
-    "sold": 5,
+    "sold": 8,
     "active": true
   },
   {
@@ -54,9 +54,9 @@
     "category": "Skincare",
     "cost_price": 70000,
     "price": 98000,
-    "stock": 55,
+    "stock": 50,
     "min_stock": 8,
-    "sold": 1,
+    "sold": 6,
     "active": true
   },
   {
@@ -514,8 +514,8 @@
     "min_stock": 8,
     "sold": 6,
     "active": true
-    },
-    {
+  },
+  {
     "id": "PRD-044",
     "name": "Kuas Foundation",
     "brand": "Aksesoris Lokal",
@@ -526,8 +526,8 @@
     "min_stock": 8,
     "sold": 6,
     "active": true
-    },
-    {
+  },
+  {
     "id": "PRD-045",
     "name": "Pouch Kosmetik",
     "brand": "Aksesoris Lokal",
@@ -538,5 +538,5 @@
     "min_stock": 6,
     "sold": 0,
     "active": false
-    }
+  }
 ]

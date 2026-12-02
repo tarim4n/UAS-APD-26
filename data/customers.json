@@ -1,134 +1,140 @@
 [
-    {
-        "id": "CUS-001",
-        "name": "Aulia Rahma",
-        "total_transactions": 3,
-        "total_spent": 1766500
-    },
-    {
-        "id": "CUS-002",
-        "name": "Bunga Citra",
-        "total_transactions": 1,
-        "total_spent": 431300
-    },
-    {
-        "id": "CUS-003",
-        "name": "Cindy Maharani",
-        "total_transactions": 3,
-        "total_spent": 1014600
-    },
-    {
-        "id": "CUS-004",
-        "name": "Dewi Lestari",
-        "total_transactions": 0,
-        "total_spent": 0
-    },
-    {
-        "id": "CUS-005",
-        "name": "Eka Putri",
-        "total_transactions": 2,
-        "total_spent": 1343500
-    },
-    {
-        "id": "CUS-006",
-        "name": "Fitri Handayani",
-        "total_transactions": 2,
-        "total_spent": 596100
-    },
-    {
-        "id": "CUS-007",
-        "name": "Gita Permata",
-        "total_transactions": 0,
-        "total_spent": 0
-    },
-    {
-        "id": "CUS-008",
-        "name": "Hana Safira",
-        "total_transactions": 0,
-        "total_spent": 0
-    },
-    {
-        "id": "CUS-009",
-        "name": "Intan Pertiwi",
-        "total_transactions": 1,
-        "total_spent": 108000
-    },
-    {
-        "id": "CUS-010",
-        "name": "Jihan Aulia",
-        "total_transactions": 1,
-        "total_spent": 394250
-    },
-    {
-        "id": "CUS-011",
-        "name": "Kirana Larasati",
-        "total_transactions": 2,
-        "total_spent": 586000
-    },
-    {
-        "id": "CUS-012",
-        "name": "Lia Amelia",
-        "total_transactions": 3,
-        "total_spent": 1225750
-    },
-    {
-        "id": "CUS-013",
-        "name": "Maya Anggraini",
-        "total_transactions": 3,
-        "total_spent": 580000
-    },
-    {
-        "id": "CUS-014",
-        "name": "Nadia Putri",
-        "total_transactions": 2,
-        "total_spent": 793200
-    },
-    {
-        "id": "CUS-015",
-        "name": "Olivia Rahayu",
-        "total_transactions": 2,
-        "total_spent": 566800
-    },
-    {
-        "id": "CUS-016",
-        "name": "Putri Ayu",
-        "total_transactions": 0,
-        "total_spent": 0
-    },
-    {
-        "id": "CUS-017",
-        "name": "Qonita Zahra",
-        "total_transactions": 3,
-        "total_spent": 676600
-    },
-    {
-        "id": "CUS-018",
-        "name": "Rani Oktaviani",
-        "total_transactions": 3,
-        "total_spent": 1494400
-    },
-    {
-        "id": "CUS-019",
-        "name": "Salsabila Nur",
-        "total_transactions": 1,
-        "total_spent": 130000
-    },
-    {
-        "id": "CUS-020",
-        "name": "Tiara Andini",
-        "total_transactions": 2,
-        "total_spent": 547000
-    },
-    {
-        "id": "CUS-021",
-        "name": "Umi Kalsum",
-        "total_transactions": 1,
-        "total_spent": 111000
-    },
-    {
-        "id": "CUS-022",
-        "name": "Vina Melati",
-        "total_transactions": 3,
-        "total_spent": 1141600
-    }
+  {
+    "id": "CUS-001",
+    "name": "Aulia Rahma",
+    "total_transactions": 3,
+    "total_spent": 1766500
+  },
+  {
+    "id": "CUS-002",
+    "name": "Bunga Citra",
+    "total_transactions": 1,
+    "total_spent": 431300
+  },
+  {
+    "id": "CUS-003",
+    "name": "Cindy Maharani",
+    "total_transactions": 3,
+    "total_spent": 1014600
+  },
+  {
+    "id": "CUS-004",
+    "name": "Dewi Lestari",
+    "total_transactions": 0,
+    "total_spent": 0
+  },
+  {
+    "id": "CUS-005",
+    "name": "Eka Putri",
+    "total_transactions": 2,
+    "total_spent": 1343500
+  },
+  {
+    "id": "CUS-006",
+    "name": "Fitri Handayani",
+    "total_transactions": 2,
+    "total_spent": 596100
+  },
+  {
+    "id": "CUS-007",
+    "name": "Gita Permata",
+    "total_transactions": 0,
+    "total_spent": 0
+  },
+  {
+    "id": "CUS-008",
+    "name": "Hana Safira",
+    "total_transactions": 0,
+    "total_spent": 0
+  },
+  {
+    "id": "CUS-009",
+    "name": "Intan Pertiwi",
+    "total_transactions": 1,
+    "total_spent": 108000
+  },
+  {
+    "id": "CUS-010",
+    "name": "Jihan Aulia",
+    "total_transactions": 1,
+    "total_spent": 394250
+  },
+  {
+    "id": "CUS-011",
+    "name": "Kirana Larasati",
+    "total_transactions": 2,
+    "total_spent": 586000
+  },
+  {
+    "id": "CUS-012",
+    "name": "Lia Amelia",
+    "total_transactions": 3,
+    "total_spent": 1225750
+  },
+  {
+    "id": "CUS-013",
+    "name": "Maya Anggraini",
+    "total_transactions": 3,
+    "total_spent": 580000
+  },
+  {
+    "id": "CUS-014",
+    "name": "Nadia Putri",
+    "total_transactions": 2,
+    "total_spent": 793200
+  },
+  {
+    "id": "CUS-015",
+    "name": "Olivia Rahayu",
+    "total_transactions": 2,
+    "total_spent": 566800
+  },
+  {
+    "id": "CUS-016",
+    "name": "Putri Ayu",
+    "total_transactions": 0,
+    "total_spent": 0
+  },
+  {
+    "id": "CUS-017",
+    "name": "Qonita Zahra",
+    "total_transactions": 3,
+    "total_spent": 676600
+  },
+  {
+    "id": "CUS-018",
+    "name": "Rani Oktaviani",
+    "total_transactions": 3,
+    "total_spent": 1494400
+  },
+  {
+    "id": "CUS-019",
+    "name": "Salsabila Nur",
+    "total_transactions": 1,
+    "total_spent": 130000
+  },
+  {
+    "id": "CUS-020",
+    "name": "Tiara Andini",
+    "total_transactions": 2,
+    "total_spent": 547000
+  },
+  {
+    "id": "CUS-021",
+    "name": "Umi Kalsum",
+    "total_transactions": 1,
+    "total_spent": 111000
+  },
+  {
+    "id": "CUS-022",
+    "name": "Vina Melati",
+    "total_transactions": 4,
+    "total_spent": 1231600
+  },
+  {
+    "id": "CUS-023",
+    "name": "nurul",
+    "total_transactions": 1,
+    "total_spent": 465500
+  }
 ]

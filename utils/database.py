@@ -1,22 +1,18 @@
-# =====================================================
-# database.py - Membaca dan menyimpan file JSON
-# =====================================================
+
 import json
 import os
 from utils.helpers import show_error
 
-# Lokasi folder proyek dihitung dari lokasi file ini,
-# jadi program bisa dijalankan dari folder mana saja.
+
 BASE_FOLDER = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_FOLDER = os.path.join(BASE_FOLDER, "data")
 RECEIPT_FOLDER = os.path.join(BASE_FOLDER, "receipts")
 
 FILE_NAMES = ["users.json", "products.json", "categories.json",
-              "transactions.json", "customers.json"]
+"transactions.json", "customers.json"]
 
 
 def load_data(filename):
-    """Membaca file JSON dan mengembalikan list. Jika error, kembalikan list kosong."""
     path = os.path.join(DATA_FOLDER, filename)
     try:
         with open(path, "r", encoding="utf-8") as file:
@@ -37,7 +33,6 @@ def load_data(filename):
 
 
 def save_data(filename, data):
-    """Menyimpan list ke file JSON."""
     path = os.path.join(DATA_FOLDER, filename)
     try:
         with open(path, "w", encoding="utf-8") as file:
@@ -49,7 +44,6 @@ def save_data(filename, data):
 
 
 def check_data_files():
-    """Dicek saat program mulai. Mengembalikan daftar file yang bermasalah."""
     bad_files = []
     for filename in FILE_NAMES:
         path = os.path.join(DATA_FOLDER, filename)

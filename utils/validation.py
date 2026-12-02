@@ -1,12 +1,8 @@
-# =====================================================
-# validation.py - Fungsi input yang sudah divalidasi
-# Semua fungsi akan mengulang pertanyaan sampai input benar.
-# =====================================================
+
 from utils.helpers import show_error
 
 
 def input_text(prompt):
-    """Input teks, tidak boleh kosong."""
     while True:
         value = input(prompt).strip()
         if value == "":
@@ -16,7 +12,6 @@ def input_text(prompt):
 
 
 def input_int(prompt, min_value=0, max_value=None):
-    """Input angka bulat. Huruf akan ditolak (try-except)."""
     while True:
         text = input(prompt).strip()
         try:
@@ -33,7 +28,6 @@ def input_int(prompt, min_value=0, max_value=None):
 
 
 def input_choice(prompt, valid_choices):
-    """Input pilihan menu. Hanya menerima pilihan yang ada di list."""
     while True:
         value = input(prompt).strip()
         if value in valid_choices:
@@ -42,7 +36,6 @@ def input_choice(prompt, valid_choices):
 
 
 def input_yes_no(prompt):
-    """Mengembalikan True jika jawaban y, False jika n."""
     while True:
         value = input(prompt).strip().lower()
         if value == "y":
@@ -53,7 +46,6 @@ def input_yes_no(prompt):
 
 
 def input_optional_text(prompt, old_value):
-    """Untuk menu ubah data: jika hanya menekan Enter, nilai lama dipertahankan."""
     value = input(prompt).strip()
     if value == "":
         return old_value
@@ -61,7 +53,6 @@ def input_optional_text(prompt, old_value):
 
 
 def input_optional_int(prompt, old_value, min_value=0):
-    """Sama seperti di atas, tetapi untuk angka."""
     while True:
         text = input(prompt).strip()
         if text == "":

@@ -1,0 +1,22 @@
+================================================
+                     BLUSHÉ                     
+                  Beauty Store                  
+================================================
+ID Transaksi : TRX-0044
+Tanggal      : 2026-12-03 00:24:04
+Kasir        : Kasir Dina
+Pelanggan    : nurul
+------------------------------------------------
+Somethinc Niacinamide + Moisture Sabi Beet Serum
+  5 x Rp98.000                         Rp490.000
+------------------------------------------------
+Subtotal                               Rp490.000
+Diskon (%)                                    5%
+Nominal diskon                          Rp24.500
+TOTAL PEMBAYARAN                       Rp465.500
+Uang diterima                          Rp465.500
+Kembalian                                    Rp0
+------------------------------------------------
+         Terima kasih sudah berbelanja!         
+             Sampai jumpa di BLUSHÉ             
+================================================
