@@ -136,5 +136,11 @@
     "name": "nurul",
     "total_transactions": 1,
     "total_spent": 465500
+  },
+  {
+    "id": "CUS-024",
+    "name": "attar",
+    "total_transactions": 1,
+    "total_spent": 151000
   }
 ]

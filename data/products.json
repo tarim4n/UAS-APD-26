@@ -18,9 +18,9 @@
     "category": "Skincare",
     "cost_price": 22000,
     "price": 30000,
-    "stock": 52,
+    "stock": 51,
     "min_stock": 10,
-    "sold": 8,
+    "sold": 9,
     "active": true
   },
   {
@@ -114,9 +114,9 @@
     "category": "Skincare",
     "cost_price": 24000,
     "price": 33000,
-    "stock": 53,
+    "stock": 51,
     "min_stock": 8,
-    "sold": 1,
+    "sold": 3,
     "active": true
   },
   {
@@ -270,9 +270,9 @@
     "category": "Makeup",
     "cost_price": 40000,
     "price": 55000,
-    "stock": 2,
+    "stock": 1,
     "min_stock": 8,
-    "sold": 10,
+    "sold": 11,
     "active": true
   },
   {

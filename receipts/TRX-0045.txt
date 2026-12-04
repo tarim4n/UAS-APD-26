@@ -1,0 +1,26 @@
+================================================
+                     BLUSHÉ                     
+                  Beauty Store                  
+================================================
+ID Transaksi : TRX-0045
+Tanggal      : 2026-12-04 01:29:13
+Kasir        : Kasir Dina
+Pelanggan    : attar
+------------------------------------------------
+Purbasari Hyaluronic Acid Moisturizer
+  2 x Rp33.000                          Rp66.000
+Wardah Lightening Face Wash
+  1 x Rp30.000                          Rp30.000
+Luxcrime Lip Cream
+  1 x Rp55.000                          Rp55.000
+------------------------------------------------
+Subtotal                               Rp151.000
+Diskon (%)                                    0%
+Nominal diskon                               Rp0
+TOTAL PEMBAYARAN                       Rp151.000
+Uang diterima                          Rp155.000
+Kembalian                                Rp4.000
+------------------------------------------------
+         Terima kasih sudah berbelanja!         
+             Sampai jumpa di BLUSHÉ             
+================================================

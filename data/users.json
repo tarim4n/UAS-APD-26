@@ -1,20 +1,26 @@
 [
-    {
+  {
     "username": "admin",
     "password": "admin123",
     "role": "admin",
     "name": "Admin BLUSHÉ"
-    },
-    {
+  },
+  {
     "username": "kasir01",
     "password": "kasir123",
     "role": "kasir",
     "name": "Kasir Dina"
-    },
-    {
+  },
+  {
     "username": "kasir02",
     "password": "kasir123",
     "role": "kasir",
     "name": "Kasir Raka"
-    }
+  },
+  {
+    "username": "kasir03",
+    "password": "kasir123",
+    "role": "kasir",
+    "name": "kasir tanu"
+  }
 ]

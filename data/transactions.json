@@ -2201,5 +2201,52 @@
     "cancel_reason": "",
     "cancel_date": "",
     "cancelled_by": ""
+  },
+  {
+    "id": "TRX-0045",
+    "datetime": "2026-12-04 01:29:13",
+    "customer_name": "attar",
+    "cashier_username": "kasir01",
+    "cashier_name": "Kasir Dina",
+    "items": [
+      {
+        "product_id": "PRD-010",
+        "name": "Purbasari Hyaluronic Acid Moisturizer",
+        "brand": "Purbasari",
+        "category": "Skincare",
+        "price": 33000,
+        "qty": 2,
+        "subtotal": 66000
+      },
+      {
+        "product_id": "PRD-002",
+        "name": "Wardah Lightening Face Wash",
+        "brand": "Wardah",
+        "category": "Skincare",
+        "price": 30000,
+        "qty": 1,
+        "subtotal": 30000
+      },
+      {
+        "product_id": "PRD-023",
+        "name": "Luxcrime Lip Cream",
+        "brand": "Luxcrime",
+        "category": "Makeup",
+        "price": 55000,
+        "qty": 1,
+        "subtotal": 55000
+      }
+    ],
+    "subtotal": 151000,
+    "discount_percent": 0,
+    "discount_amount": 0,
+    "total": 151000,
+    "paid": 155000,
+    "change": 4000,
+    "status": "berhasil",
+    "is_demo": false,
+    "cancel_reason": "",
+    "cancel_date": "",
+    "cancelled_by": ""
   }
 ]
